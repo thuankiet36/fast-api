@@ -1,0 +1,4 @@
+FastAPI is a high-performance Python framework for building APIs.
+FastAPI is widely used for building AI backends.
+RAG (Retrieval Augmented Generation) combines document retrieval with large language models.
+RAG allows chatbots to answer questions based on private data.
